@@ -1,0 +1,10 @@
+@import 'tailwindcss';
+
+/* Tema do projeto: no Tailwind v4 a configuração vive no CSS, não em
+   tailwind.config.js. Cada variável aqui gera utilitários automaticamente
+   (ex.: --color-brand => bg-brand, text-brand, border-brand). */
+@theme {
+  --color-brand: oklch(0.55 0.2 295);
+  --color-brand-dark: oklch(0.45 0.2 295);
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
