@@ -64,7 +64,7 @@ export default function App() {
             onReset={() => setCount(0)}
           />
 
-          <Alerta tipo="error">O contador passou de 5 cliques! </Alerta>
+          { count > 5 &&<Alerta tipo="error">O contador passou de 5 cliques! </Alerta>}
 
 
           <p className="mt-4 text-sm text-slate-500 dark:text-slate-400">
